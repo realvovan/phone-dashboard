@@ -71,10 +71,10 @@ public class MainActivity extends FullScreenActivity {
 		container.addWidget(TallClockWidget.class, 0, 0);
 		container.addWidget(Calendar2by3Widget.class, 5, 0, calendarEventsProvider);
 		container.addWidget(BatteryWidget.class, 7, 0);
-		container.addWidget(WeatherWidget.class,3,1,weatherProvider,"Tetiiv",49.3695,29.6779); // hard coded the coords for my city lol;
+		container.addWidget(WeatherWidget.class, 3, 1, weatherProvider, "Kyiv", 50.45, 30.5233);
 		container.addWidget(StepsWidget.class, 3, 0, 8000, 6500);
-		container.addWidget(TrivogaWidget.class,7,1,alertsProvider,"м. Київ");
-		container.addWidget(TrivogaWidget.class,7,2,alertsProvider,"Білоцерківський район");
+		container.addWidget(TrivogaWidget.class, 7, 1, alertsProvider, "м. Київ");
+		container.addWidget(TrivogaWidget.class, 7, 2, alertsProvider, "Білоцерківський район");
 
 		if (SHOW_GRID_SQUARES) {
 			for (int x = 0; x < container.getColumns(); x++) {
