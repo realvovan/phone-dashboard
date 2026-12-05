@@ -1,7 +1,7 @@
 # PhoneDashboard
 
-> [!WARNING]
-> **Work in Progress**: This project is currently under active development. Some parameters (such as default city coordinates, alerts regions, and grid configurations) are hardcoded in `MainActivity` for rapid testing and prototyping. Flexible settings and customization UI are planned for future releases.
+> [!NOTE]
+> I am stopping the development of this app because i no longer have access to an android phone to create this app for. Thanks for sticking around!
 
 **PhoneDashboard** is an open-source Android application designed to repurpose unused or daily-driver Android smartphones and tablets into dedicated, always-on smart desk clocks and interactive dashboards.
 
